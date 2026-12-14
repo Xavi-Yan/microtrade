@@ -13,8 +13,8 @@ namespace microtrade {
     using Quantity = int64_t;
 
     struct Order {
-        OrderId id;
         OrderType type;
+        OrderId id;
         Price price;
         Quantity quantity;
         uint64_t sequence;
